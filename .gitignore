@@ -1,0 +1,6 @@
+# Never commit business data or backups
+icotech-backup-*.json
+*.backup.json
+.DS_Store
+Thumbs.db
+node_modules/
